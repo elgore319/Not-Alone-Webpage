@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>White Knuckle: Not Alone, the co-op mod</title>
-<meta name="description" content="Not Alone is a free co-op mod for White Knuckle. Climb the superstructure with up to 8 friends: one mass, shared enemies, revives and an optional team rope.">
+<title>Crew, a co-op mod for White Knuckle</title>
+<meta name="description" content="Crew is a free co-op mod for White Knuckle. Climb the superstructure with up to 8 friends: one mass, shared enemies, revives and an optional team rope.">
 <meta name="theme-color" content="#0d0c0a">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tinkerwithwandsanywhere.com/">
-<meta property="og:title" content="White Knuckle: Not Alone, the co-op mod">
+<meta property="og:title" content="Crew, a co-op mod for White Knuckle">
 <meta property="og:description" content="Climb the superstructure with up to 8 friends. Free mod, one-click installer.">
 <meta property="og:image" content="https://tinkerwithwandsanywhere.com/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -277,9 +277,9 @@
 
 <header class="bar">
   <div class="wrap">
-    <a class="logo" href="#" aria-label="Not Alone home">
+    <a class="logo" href="#" aria-label="Crew home">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="7" fill="none" stroke="#d9822b" stroke-width="3.5"/><path d="M23 11l-6 9" stroke="#f2a93b" stroke-width="3"/></svg>
-      <b>Not Alone</b>
+      <b>Crew</b>
     </a>
     <nav>
       <a href="#features">Features</a>
@@ -296,7 +296,7 @@
   <figure class="cover">
     <picture>
       <source srcset="cover.webp" type="image/webp">
-      <img src="cover.jpg" alt="White Knuckle: Not Alone cover art. One climber hangs on by one hand while a teammate dangles below on the rope." width="1600" height="900" fetchpriority="high">
+      <img src="cover.jpg" alt="White Knuckle: Crew cover art. One climber hangs on by one hand while a teammate dangles below on the rope." width="1600" height="900" fetchpriority="high">
     </picture>
   </figure>
   <div class="hero-body">
@@ -377,8 +377,8 @@
     <ol class="steps">
       <li><h3>Download</h3><p>Close White Knuckle, then download the installer zip with the button at the top.</p></li>
       <li><h3>Extract the whole zip</h3><p>Anywhere you like (right-click, Extract All). Running it from inside the zip won't work.</p></li>
-      <li><h3>Run "Install Not Alone.bat"</h3><p>It finds your game through Steam and installs BepInEx (the mod loader) and Not Alone. If Windows says "Windows protected your PC", click More info, then Run anyway.</p></li>
-      <li><h3>Start the game</h3><p>Pick <strong>NOT ALONE</strong> in the main menu to host a lobby or join a friend's. Everyone in a lobby needs the same Not Alone version, and the mod keeps itself up to date: new versions download when the game starts and apply after a restart.</p></li>
+      <li><h3>Run "Install Crew.bat"</h3><p>It finds your game through Steam and installs BepInEx (the mod loader) and Crew. If Windows says "Windows protected your PC", click More info, then Run anyway.</p></li>
+      <li><h3>Start the game</h3><p>Pick <strong>CREW</strong> in the main menu to host a lobby or join a friend's. Everyone in a lobby needs the same Crew version, and the mod keeps itself up to date: new versions download when the game starts and apply after a restart.</p></li>
     </ol>
     <div class="side">
       <div class="panel"><h3>Controls</h3>
@@ -391,17 +391,17 @@
       </div>
       <div class="panel" id="modonly-note" hidden><h3>Already run BepInEx 5?</h3>
         <p>Grab the <a id="dl-modonly" href="#install">mod-only zip</a> and put <code>BepInEx\plugins\Belay\Belay.dll</code> in your game folder. The file keeps the mod's original name, Belay, so updates keep working.</p>
-        <p>To remove Not Alone, run "Uninstall Not Alone.bat". It leaves BepInEx and your other mods alone.</p>
+        <p>To remove Crew, run "Uninstall Crew.bat". It leaves BepInEx and your other mods alone.</p>
       </div>
     </div>
   </div>
 </div></section>
 
 <section id="support" hidden><div class="wrap">
-  <div class="head"><div class="label">Optional</div><h2>Support Not Alone</h2></div>
+  <div class="head"><div class="label">Optional</div><h2>Support Crew</h2></div>
   <div class="support">
     <div>
-      <p class="support-lede">Not Alone is free and always will be. If you're having fun with it, you can chip in to help us keep building it. Every bit goes into more time on the mod.</p>
+      <p class="support-lede">Crew is free and always will be. If you're having fun with it, you can chip in to help us keep building it. Every bit goes into more time on the mod.</p>
       <p class="muted">Supporting is completely optional.</p>
     </div>
     <div class="support-links" id="support-links"></div>
@@ -413,17 +413,17 @@
   <div class="faq">
     <details><summary>Windows warned me about the installer. Is it safe?</summary><p>The warning appears for any new download that isn't code-signed. The installer is a plain script you can open in Notepad, and it only touches your White Knuckle folder.</p></details>
     <details><summary>Will it change my saves?</summary><p>Solo play is unchanged. In a co-op lobby, runs use the host's progression, and a disk save belongs to the whole team: it's only used when everyone is down, and then the whole team comes back from it together.</p></details>
-    <details><summary>I have another multiplayer mod installed.</summary><p>Two multiplayer mods at once will fight each other. Open NOT ALONE in the main menu, switch the other one off in the Mods tab, and restart the game.</p></details>
+    <details><summary>I have another multiplayer mod installed.</summary><p>Two multiplayer mods at once will fight each other. Open CREW in the main menu, switch the other one off in the Mods tab, and restart the game.</p></details>
     <details><summary>Something broke. Where do I report it?</summary><p>Open an issue on <a href="https://github.com/elgore319/Belay_Mod/issues">GitHub</a> and attach <code>BepInEx\LogOutput.log</code> from your game folder.</p></details>
   </div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
-  <p><a class="logo" href="#"><b>Not Alone</b></a></p>
+  <p><a class="logo" href="#"><b>Crew</b></a></p>
   <div>
-    <p>Not Alone is free to download and play. See the <a href="LICENSE.txt">license</a> and the <a href="THIRD-PARTY-NOTICES.txt">third-party notices</a>.</p>
-    <p>Not Alone is a fan-made mod. It isn't made, endorsed or supported by Dark Machine Games or DreadXP. White Knuckle is their game.</p>
+    <p>Crew is free to download and play. See the <a href="LICENSE.txt">license</a> and the <a href="THIRD-PARTY-NOTICES.txt">third-party notices</a>.</p>
+    <p>Crew is a fan-made mod. It isn't made, endorsed or supported by Dark Machine Games or DreadXP. White Knuckle is their game.</p>
   </div>
 </div></footer>
 
@@ -462,7 +462,7 @@
       if (inList) { out.push("</ul>"); inList = false; }
       if (!t) return;
       var h = /^#{1,6}\s+(.*)/.exec(t);
-      if (h) { if (!/^(Belay|Tethered|(White Knuckle:\s*)?Not Alone)\s+v?\d/i.test(h[1])) out.push("<h4>" + inline(h[1]) + "</h4>"); return; }
+      if (h) { if (!/^(Belay|Tethered|(White Knuckle:\s*)?(Not Alone|Crew))\s+v?\d/i.test(h[1])) out.push("<h4>" + inline(h[1]) + "</h4>"); return; }
       out.push("<p>" + inline(t) + "</p>");
     });
     if (inList) out.push("</ul>");
@@ -508,7 +508,7 @@
       var ver = latest.tag_name.replace(/^v/i, "");
       if (inst) document.getElementById("dl-installer").href = inst;
       if (mod) document.getElementById("dl-modonly").href = mod;
-      document.querySelector("#dl-installer span").textContent = "Download Not Alone " + ver;
+      document.querySelector("#dl-installer span").textContent = "Download Crew " + ver;
       document.getElementById("dl-meta").innerHTML =
         "<b>v" + esc(ver) + "</b> &middot; " + esc(date(latest.published_at)) +
         " &middot; Windows &middot; free &middot; needs White Knuckle on Steam";
