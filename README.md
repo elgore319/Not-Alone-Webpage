@@ -4,7 +4,7 @@ This repo hosts the download page for Crew, the co-op mod for White Knuckle, on 
 
 | Path | What it does |
 | --- | --- |
-| `index.html` | The page. Reads releases, download links and the changelog from `elgore319/Belay_Mod` releases at load (`REPO` near the bottom of the file). |
+| `index.html` | The page. Reads releases, download links and the changelog from `BrassWhuckle/Crew` releases at load (`REPO` near the bottom of the file). |
 | `cover.jpg`, `cover.webp` | Hero cover art (White Knuckle: Crew cinematic cover, 1600x900). `climber.png` is the old hero image, no longer used. |
 | `LICENSE.txt`, `THIRD-PARTY-NOTICES.txt` | Linked from the page footer. |
 

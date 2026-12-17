@@ -21,7 +21,7 @@ UnityDoorstop source code: https://github.com/NeighTools/UnityDoorstop
 (release v4.6.0). It is distributed unmodified. You may replace winhttp.dll
 with your own build of UnityDoorstop.
 
-Belay.dll itself contains no third-party code. At runtime it uses BepInEx,
+Crew.dll itself contains no third-party code. At runtime it uses BepInEx,
 HarmonyX and the game's own copies of Unity and Facepunch.Steamworks, none of
 which are redistributed with Crew.
 
