@@ -390,7 +390,7 @@
         </ul>
       </div>
       <div class="panel" id="modonly-note" hidden><h3>Already run BepInEx 5?</h3>
-        <p>Grab the <a id="dl-modonly" href="#install">mod-only zip</a> and put <code>BepInEx\plugins\Belay\Belay.dll</code> in your game folder. The file keeps the mod's original name, Belay, so updates keep working.</p>
+        <p>Grab the <a id="dl-modonly" href="#install">mod-only zip</a> and put <code>BepInEx\plugins\Crew\Crew.dll</code> in your game folder.</p>
         <p>To remove Crew, run "Uninstall Crew.bat". It leaves BepInEx and your other mods alone.</p>
       </div>
     </div>
@@ -414,7 +414,7 @@
     <details><summary>Windows warned me about the installer. Is it safe?</summary><p>The warning appears for any new download that isn't code-signed. The installer is a plain script you can open in Notepad, and it only touches your White Knuckle folder.</p></details>
     <details><summary>Will it change my saves?</summary><p>Solo play is unchanged. In a co-op lobby, runs use the host's progression, and a disk save belongs to the whole team: it's only used when everyone is down, and then the whole team comes back from it together.</p></details>
     <details><summary>I have another multiplayer mod installed.</summary><p>Two multiplayer mods at once will fight each other. Open CREW in the main menu, switch the other one off in the Mods tab, and restart the game.</p></details>
-    <details><summary>Something broke. Where do I report it?</summary><p>Open an issue on <a href="https://github.com/elgore319/Belay_Mod/issues">GitHub</a> and attach <code>BepInEx\LogOutput.log</code> from your game folder.</p></details>
+    <details><summary>Something broke. Where do I report it?</summary><p>Open an issue on <a href="https://github.com/BrassWhuckle/Crew/issues">GitHub</a> and attach <code>BepInEx\LogOutput.log</code> from your game folder.</p></details>
   </div>
 </div></section>
 </main>
@@ -434,7 +434,7 @@
 <script>
 (function () {
   // Where releases come from. Change this in one place if it moves.
-  var REPO = "elgore319/Belay_Mod";
+  var REPO = "BrassWhuckle/Crew";
   var API = "https://api.github.com/repos/" + REPO + "/releases?per_page=30";
   // Only public releases appear on the site: 1.0.0 and up, no test builds. The 0.x builds stay on GitHub for the updater.
   function isPublic(r) {
@@ -462,7 +462,7 @@
       if (inList) { out.push("</ul>"); inList = false; }
       if (!t) return;
       var h = /^#{1,6}\s+(.*)/.exec(t);
-      if (h) { if (!/^(Belay|Tethered|(White Knuckle:\s*)?(Not Alone|Crew))\s+v?\d/i.test(h[1])) out.push("<h4>" + inline(h[1]) + "</h4>"); return; }
+      if (h) { if (!/^(White Knuckle:\s*)?Crew\s+v?\d/i.test(h[1])) out.push("<h4>" + inline(h[1]) + "</h4>"); return; }
       out.push("<p>" + inline(t) + "</p>");
     });
     if (inList) out.push("</ul>");
